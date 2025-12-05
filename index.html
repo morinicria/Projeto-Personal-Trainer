@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marcelo Benitez | Consultoria Fitness</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f7f7f7;
+            color: #222;
+        }
+
+        header {
+            background: url(MARCELO-LOGO.png) center/cover no-repeat;
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: #fff;
+            padding: 20px;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.3rem;
+            max-width: 700px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 15px 25px;
+            background: #25d366;
+            color: #fff;
+            border-radius: 8px;
+            text-decoration: none;
+            font-size: 1.1rem;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #1ebe5d;
+        }
+
+        section {
+            padding: 60px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 2rem;
+        }
+
+        .sobre, .servicos {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .sobre img {
+            width: 350px;
+            border-radius: 12px;
+        }
+
+        .sobre div, .servico {
+            flex: 1;
+        }
+
+        .servicos {
+            justify-content: center;
+        }
+
+        .servico {
+            background: #fff;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 0 12px rgba(0,0,0,0.1);
+            max-width: 420px;
+            text-align: center;
+        }
+
+        .servico h3 {
+            margin-bottom: 10px;
+            font-size: 1.6rem;
+        }
+
+        .servico p {
+            font-size: 1rem;
+            margin-bottom: 15px;
+        }
+
+        .preco {
+            font-size: 1.4rem;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        footer {
+            background: #111;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+            font-size: 0.9rem;
+            margin-top: 40px;
+        }
+
+        /* NEW STYLES */
+        .antes-depois {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .antes-depois img {
+            width: 45%;
+            max-width: 500px;
+            border-radius: 8px;
+        }
+
+        .audio-section {
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        audio {
+            width: 100%;
+            max-width: 500px;
+        }
+
+        .campeonato {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .campeonato img {
+            width: 60%;
+            max-width: 600px;
+            border-radius: 12px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- HERO -->
+    <header>
+        <h1>Marcelo Benitez</h1>
+        <p>Personal Trainer em Curitiba — 10+ anos ajudando pessoas a transformarem seus corpos e alcançarem resultados reais.</p>
+        <a class="btn" href="https://wa.me/5500000000000" target="_blank">Fale comigo no WhatsApp</a>
+    </header>
+
+    <!-- SOBRE -->
+    <section id="sobre">
+        <h2>Sobre Mim</h2>
+        <div class="sobre">
+            <img src="Marcelo 3.jpg" alt="Personal Trainer">
+            <div>
+                <p>Olá! Sou Marcelo Benitez, personal trainer há mais de 10 anos, atuando em Curitiba e ajudando centenas de alunos a alcançarem sua melhor versão. Durante as manhãs, trabalho presencialmente na SmartFit, e à tarde ofereço consultorias premium personalizadas para quem busca evolução com acompanhamento próximo.</p>
+                <p>Agora, para expandir meu alcance, criei esta página para oferecer meus serviços tanto online quanto presencialmente.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section id="servicos">
+        <h2>Consultorias</h2>
+        <div class="servicos">
+
+            <!-- CONSULTORIA ONLINE -->
+            <div class="servico">
+                <h3>Consultoria Online</h3>
+                <p class="preco">R$ 100/mês</p>
+                <p>Treinos enviados pelo WhatsApp, dicas personalizadas, ajustes semanais e acompanhamento direto comigo.</p>
+                <a class="btn" href="https://wa.me/5500000000000" target="_blank">Contratar</a>
+            </div>
+
+            <!-- CONSULTORIA PRESENCIAL -->
+            <div class="servico">
+                <h3>Consultoria Presencial</h3>
+                <p class="preco">R$ 50 por aula</p>
+                <p>Treino presencial comigo + plano alimentar básico, suporte e dicas exclusivas.</p>
+                <a class="btn" href="https://wa.me/5500000000000" target="_blank">Agendar Aula</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO ANTES E DEPOIS -->
+    <section class="antes-depois">
+        <h2>Antes e Depois</h2>
+        <div>
+            <h3>Confira a transformação de um dos meus clientes após 3 meses de treino intensivo e acompanhamento personalizado.</h3>
+            <div>
+                <img src="evolução 1.jfif" alt="Antes do Cliente 2">
+                <img src="evolução 2.jfif" alt="Depois do Cliente 2">
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO CAMPEONATO -->
+    <section class="campeonato">
+        <h2>Campeonato que eu Ganhei</h2>
+        <div>
+            <img src="campeao.png" alt="Campeonato Ganhado">
+        </div>
+        <p>Com muito esforço e dedicação, conquistei o 1º lugar no campeonato de <em>Fitness</em>, um reconhecimento pelo meu trabalho e dedicação no mundo fitness. Esta vitória me motivou ainda mais a ajudar meus alunos a superarem seus próprios limites e a conquistarem resultados incríveis!</p>
+    </section>
+
+    <!-- SEÇÃO DE ÁUDIO -->
+    <section class="audio-section">
+        <h2>Escute um depoimento</h2>
+        <audio controls>
+            <source src="depoimento.wav" type="audio/mp3">
+            Seu navegador não suporta o elemento de áudio.
+        </audio>
+    </section>
+
+    <!-- CALL TO ACTION FINAL -->
+    <section>
+        <h2>Pronto para começar sua evolução?</h2>
+        <p style="text-align:center; max-width:700px; margin:auto;">
+            Vamos juntos construir um corpo mais forte, saudável e esteticamente melhor. Entre em contato e darei todo o suporte necessário.
+        </p>
+        <div style="text-align:center; margin-top:25px;">
+            <a class="btn" href="https://wa.me/5500000000000" target="_blank">Chamar no WhatsApp</a>
+        </div>
+    </section>
+
+    <footer>
+        © 2025 - Marcelo Benitez | Consultoria Fitness • Criado para fins de apresentação
+    </footer>
+
+</body>
+</html>
